@@ -5,8 +5,8 @@
   "description": "Portfolio Backend API & Admin Dashboard",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js"
+    "start": "node init && node src/server.js",
+    "dev": "node init && node --watch src/server.js"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
